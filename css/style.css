@@ -1,0 +1,103 @@
+/* Estilo general del cuerpo */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212; /* Fondo oscuro */
+    color: #e0e0e0; /* Texto gris claro */
+}
+
+/* Header */
+header {
+    background-color: #1f1f1f;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+header h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 28px;
+}
+
+/* Main */
+main {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #1b1b1b;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.05);
+}
+
+/* Títulos */
+main h2 {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Etiquetas y campos */
+label {
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+select, input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 6px;
+    outline: none;
+}
+
+select:hover, input[type="number"]:hover {
+    border-color: #777;
+}
+
+/* Botón Calcular */
+button {
+    width: 100%;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #005fcc;
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #2b2b2b;
+    border-radius: 6px;
+    border-left: 4px solid #0077ff;
+}
+
+#textoResultado {
+    font-size: 18px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background-color: #1f1f1f;
+    color: #a8a8a8;
+    font-size: 14px;
+    border-top: 1px solid #333;
+}

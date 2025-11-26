@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Monetario</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Conversor Monetario</h1>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <h2>Ingrese los datos para convertir</h2>
+
+        <!-- Seleccion de moneda de origen -->
+        <label for="monedaOrigen">Moneda de origen:</label>
+        <select id="monedaOrigen">
+            <option value="MXN">Peso Mexicano (MXN)</option>
+            <option value="USD">Dólar Estadounidense (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="JPY">Yen Japonés (JPY)</option>
+            <option value="GBP">Libra Esterlina (GBP)</option>
+        </select>
+        <br><br>
+
+        <!-- Seleccion de moneda destino -->
+        <label for="monedaDestino">Convertir a:</label>
+        <select id="monedaDestino">
+            <option value="USD">Dólar Estadounidense (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="MXN">Peso Mexicano (MXN)</option>
+            <option value="JPY">Yen Japonés (JPY)</option>
+            <option value="GBP">Libra Esterlina (GBP)</option>
+        </select>
+        <br><br>
+
+        <!-- Cantidad -->
+        <label for="cantidad">Cantidad a convertir:</label>
+        <input type="number" id="cantidad" placeholder="Ingrese cantidad">
+        <br><br>
+
+        <!-- Boton de conversion -->
+        <button id="btnConvertir">Calcular</button>
+
+        <br><br>
+
+        <!-- Resultado -->
+        <div id="resultado">
+            <p id="textoResultado"></p>
+        </div>
+
+    </main>
+
+    <script src="js/javascript.js"></script>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Práctica de conversión de monedas – Derechos Reservados</p>
+    </footer>
+
+</body>
+</html>
